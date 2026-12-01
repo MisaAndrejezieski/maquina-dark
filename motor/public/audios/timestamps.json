@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "palavra": "E",
+    "inicio_ms": 100.0,
+    "duracao_ms": 162.5
+  },
+  {
+    "palavra": "ai",
+    "inicio_ms": 275.0,
+    "duracao_ms": 250.0
+  },
+  {
+    "palavra": "bora",
+    "inicio_ms": 750.0,
+    "duracao_ms": 287.5
+  },
+  {
+    "palavra": "testar",
+    "inicio_ms": 1050.0,
+    "duracao_ms": 325.0
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 1387.5,
+    "duracao_ms": 50.0
+  },
+  {
+    "palavra": "maquina",
+    "inicio_ms": 1450.0,
+    "duracao_ms": 425.0
+  },
+  {
+    "palavra": "sem",
+    "inicio_ms": 1887.5,
+    "duracao_ms": 175.0
+  },
+  {
+    "palavra": "gastar",
+    "inicio_ms": 2075.0,
+    "duracao_ms": 375.0
+  },
+  {
+    "palavra": "um",
+    "inicio_ms": 2462.5,
+    "duracao_ms": 75.0
+  },
+  {
+    "palavra": "centavo",
+    "inicio_ms": 2550.0,
+    "duracao_ms": 550.0
+  },
+  {
+    "palavra": "com",
+    "inicio_ms": 3112.5,
+    "duracao_ms": 175.0
+  },
+  {
+    "palavra": "API",
+    "inicio_ms": 3300.0,
+    "duracao_ms": 462.5
+  }
+]
