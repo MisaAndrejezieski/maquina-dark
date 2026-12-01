@@ -362,19 +362,7 @@ export const MyComposition: React.FC = () => {
               textTransform: 'uppercase',
               textShadow:
                 '0 5px 0 #111827, 0 12px 28px rgba(0,0,0,.95)',
-              scale: interpolate(
-                tempoAtualMs,
-                [
-                  palavraAtiva.inicio_ms,
-                  palavraAtiva.inicio_ms + 100,
-                  palavraAtiva.inicio_ms + palavraAtiva.duracao_ms,
-                ],
-                [0.92, 1, 0.98],
-                {
-                  extrapolateLeft: 'clamp',
-                  extrapolateRight: 'clamp',
-                }
-              ),
+              scale: 1,
             }}
           >
             {palavraAtiva.palavra}
