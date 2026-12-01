@@ -26,7 +26,9 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "validate": "cd .. && .\\.venv\\Scripts\\python.exe scripts\\validar_projeto.py",
+    "render": "remotion render MyComp ..\\output\\video_final.mp4"
   },
   "allowScripts": {
     "esbuild": false

@@ -1,11 +1,8 @@
 {
   "etapa": "concluido",
+  "perfil": "agentes/perfis/perfil.json",
   "roteiro_aprovado": true,
   "audio_gerado": true,
   "video_renderizado": true,
   "arquivo_final": "output/video_final.mp4"
-  "perfil": "agentes/perfis/perfil.json",
-  "roteiro_aprovado": false,
-  "audio_gerado": false,
-  "video_renderizado": false
 }

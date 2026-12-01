@@ -14,7 +14,22 @@ interface PalavraTempo {
   duracao_ms: number;
 }
 
-const listaPalavras = timestampsData as PalavraTempo[];
+const isPalavraTempo = (item: unknown): item is PalavraTempo => {
+  if (!item || typeof item !== 'object') {
+    return false;
+  }
+
+  const candidate = item as Record<string, unknown>;
+  return (
+    typeof candidate.palavra === 'string' &&
+    typeof candidate.inicio_ms === 'number' &&
+    typeof candidate.duracao_ms === 'number'
+  );
+};
+
+const listaPalavras = Array.isArray(timestampsData)
+  ? timestampsData.filter(isPalavraTempo)
+  : [];
 
 export const MyComposition: React.FC = () => {
   const frame = useCurrentFrame();
