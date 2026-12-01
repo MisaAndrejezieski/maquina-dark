@@ -147,6 +147,34 @@ if ffprobe:
             if stream.get("r_frame_rate") != "30/1":
                 erros.append("O video final nao esta em 30 fps")
 
+    resultado_audio = subprocess.run(
+        [
+            ffprobe,
+            "-v",
+            "error",
+            "-select_streams",
+            "a:0",
+            "-show_entries",
+            "stream=codec_name,codec_type",
+            "-of",
+            "json",
+            str(mp4_path),
+        ],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if mp4_path.is_file() and resultado_audio.returncode == 0:
+        try:
+            stream = json.loads(resultado_audio.stdout)["streams"][0]
+        except (json.JSONDecodeError, KeyError, IndexError):
+            erros.append("O video final nao possui pista de audio")
+        else:
+            if stream.get("codec_type") != "audio":
+                erros.append("A primeira pista de audio nao foi encontrada")
+            if stream.get("codec_name") not in ("aac", "mp3"):
+                erros.append("A pista de audio do video final usa um codec inesperado")
+
 if erros:
     print("VALIDACAO FALHOU")
     for erro in erros:
