@@ -1,0 +1,7 @@
+{
+  "etapa": "validando_render",
+  "perfil": "agentes/perfis/perfil.json",
+  "roteiro_aprovado": false,
+  "audio_gerado": false,
+  "video_renderizado": false
+}

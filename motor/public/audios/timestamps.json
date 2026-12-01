@@ -1,62 +1,402 @@
 [
   {
-    "palavra": "E",
+    "palavra": "Seu",
     "inicio_ms": 100.0,
-    "duracao_ms": 162.5
+    "duracao_ms": 312.5
   },
   {
-    "palavra": "ai",
-    "inicio_ms": 275.0,
-    "duracao_ms": 250.0
+    "palavra": "corpo",
+    "inicio_ms": 425.0,
+    "duracao_ms": 387.5
   },
   {
-    "palavra": "bora",
-    "inicio_ms": 750.0,
-    "duracao_ms": 287.5
+    "palavra": "treme",
+    "inicio_ms": 825.0,
+    "duracao_ms": 262.5
   },
   {
-    "palavra": "testar",
-    "inicio_ms": 1050.0,
+    "palavra": "de",
+    "inicio_ms": 1100.0,
+    "duracao_ms": 112.5
+  },
+  {
+    "palavra": "frio",
+    "inicio_ms": 1225.0,
     "duracao_ms": 325.0
   },
   {
-    "palavra": "a",
-    "inicio_ms": 1387.5,
-    "duracao_ms": 50.0
+    "palavra": "por",
+    "inicio_ms": 1562.5,
+    "duracao_ms": 125.0
   },
   {
-    "palavra": "maquina",
-    "inicio_ms": 1450.0,
-    "duracao_ms": 425.0
+    "palavra": "uma",
+    "inicio_ms": 1700.0,
+    "duracao_ms": 137.5
+  },
+  {
+    "palavra": "razão",
+    "inicio_ms": 1850.0,
+    "duracao_ms": 325.0
+  },
+  {
+    "palavra": "meio",
+    "inicio_ms": 2187.5,
+    "duracao_ms": 237.5
+  },
+  {
+    "palavra": "dramática",
+    "inicio_ms": 2437.5,
+    "duracao_ms": 587.5
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 3337.5,
+    "duracao_ms": 112.5
+  },
+  {
+    "palavra": "vida",
+    "inicio_ms": 3462.5,
+    "duracao_ms": 237.5
+  },
+  {
+    "palavra": "decidiu",
+    "inicio_ms": 3712.5,
+    "duracao_ms": 400.0
+  },
+  {
+    "palavra": "ligar",
+    "inicio_ms": 4125.0,
+    "duracao_ms": 287.5
+  },
+  {
+    "palavra": "o",
+    "inicio_ms": 4425.0,
+    "duracao_ms": 37.5
+  },
+  {
+    "palavra": "aquecedor",
+    "inicio_ms": 4475.0,
+    "duracao_ms": 562.5
   },
   {
     "palavra": "sem",
-    "inicio_ms": 1887.5,
-    "duracao_ms": 175.0
+    "inicio_ms": 5050.0,
+    "duracao_ms": 212.5
   },
   {
-    "palavra": "gastar",
-    "inicio_ms": 2075.0,
-    "duracao_ms": 375.0
+    "palavra": "consentimento",
+    "inicio_ms": 5275.0,
+    "duracao_ms": 775.0
+  },
+  {
+    "palavra": "O",
+    "inicio_ms": 6912.5,
+    "duracao_ms": 112.5
+  },
+  {
+    "palavra": "tremor",
+    "inicio_ms": 7037.5,
+    "duracao_ms": 437.5
+  },
+  {
+    "palavra": "é",
+    "inicio_ms": 7487.5,
+    "duracao_ms": 50.0
+  },
+  {
+    "palavra": "uma",
+    "inicio_ms": 7550.0,
+    "duracao_ms": 150.0
+  },
+  {
+    "palavra": "reação",
+    "inicio_ms": 7712.5,
+    "duracao_ms": 475.0
+  },
+  {
+    "palavra": "involuntária",
+    "inicio_ms": 8200.0,
+    "duracao_ms": 662.5
+  },
+  {
+    "palavra": "dos",
+    "inicio_ms": 8875.0,
+    "duracao_ms": 187.5
+  },
+  {
+    "palavra": "músculos",
+    "inicio_ms": 9075.0,
+    "duracao_ms": 575.0
+  },
+  {
+    "palavra": "que",
+    "inicio_ms": 9900.0,
+    "duracao_ms": 137.5
+  },
+  {
+    "palavra": "se",
+    "inicio_ms": 10050.0,
+    "duracao_ms": 125.0
+  },
+  {
+    "palavra": "contraem",
+    "inicio_ms": 10187.5,
+    "duracao_ms": 462.5
+  },
+  {
+    "palavra": "rapidamente",
+    "inicio_ms": 10662.5,
+    "duracao_ms": 687.5
+  },
+  {
+    "palavra": "para",
+    "inicio_ms": 11362.5,
+    "duracao_ms": 187.5
+  },
+  {
+    "palavra": "gerar",
+    "inicio_ms": 11562.5,
+    "duracao_ms": 287.5
+  },
+  {
+    "palavra": "calor.",
+    "inicio_ms": 11862.5,
+    "duracao_ms": 412.5
+  },
+  {
+    "palavra": "Quanto",
+    "inicio_ms": 13137.5,
+    "duracao_ms": 362.5
+  },
+  {
+    "palavra": "mais",
+    "inicio_ms": 13512.5,
+    "duracao_ms": 225.0
+  },
+  {
+    "palavra": "frio",
+    "inicio_ms": 13750.0,
+    "duracao_ms": 325.0
+  },
+  {
+    "palavra": "mais",
+    "inicio_ms": 14350.0,
+    "duracao_ms": 237.5
+  },
+  {
+    "palavra": "o",
+    "inicio_ms": 14600.0,
+    "duracao_ms": 112.5
+  },
+  {
+    "palavra": "cérebro",
+    "inicio_ms": 14725.0,
+    "duracao_ms": 425.0
+  },
+  {
+    "palavra": "ordena",
+    "inicio_ms": 15162.5,
+    "duracao_ms": 400.0
+  },
+  {
+    "palavra": "essa",
+    "inicio_ms": 15575.0,
+    "duracao_ms": 225.0
+  },
+  {
+    "palavra": "tremedeira",
+    "inicio_ms": 15812.5,
+    "duracao_ms": 525.0
+  },
+  {
+    "palavra": "como",
+    "inicio_ms": 16612.5,
+    "duracao_ms": 212.5
   },
   {
     "palavra": "um",
-    "inicio_ms": 2462.5,
+    "inicio_ms": 16837.5,
+    "duracao_ms": 87.5
+  },
+  {
+    "palavra": "aplicativo",
+    "inicio_ms": 16937.5,
+    "duracao_ms": 612.5
+  },
+  {
+    "palavra": "rodando",
+    "inicio_ms": 17562.5,
+    "duracao_ms": 412.5
+  },
+  {
+    "palavra": "em",
+    "inicio_ms": 17987.5,
+    "duracao_ms": 62.5
+  },
+  {
+    "palavra": "segundo",
+    "inicio_ms": 18062.5,
+    "duracao_ms": 437.5
+  },
+  {
+    "palavra": "plano",
+    "inicio_ms": 18512.5,
+    "duracao_ms": 387.5
+  },
+  {
+    "palavra": "e",
+    "inicio_ms": 18912.5,
+    "duracao_ms": 37.5
+  },
+  {
+    "palavra": "sugando",
+    "inicio_ms": 18962.5,
+    "duracao_ms": 400.0
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 19375.0,
+    "duracao_ms": 25.0
+  },
+  {
+    "palavra": "bateria",
+    "inicio_ms": 19412.5,
+    "duracao_ms": 537.5
+  },
+  {
+    "palavra": "Mas",
+    "inicio_ms": 20812.5,
+    "duracao_ms": 312.5
+  },
+  {
+    "palavra": "tem",
+    "inicio_ms": 21137.5,
+    "duracao_ms": 150.0
+  },
+  {
+    "palavra": "um",
+    "inicio_ms": 21300.0,
+    "duracao_ms": 87.5
+  },
+  {
+    "palavra": "detalhe",
+    "inicio_ms": 21400.0,
+    "duracao_ms": 487.5
+  },
+  {
+    "palavra": "se",
+    "inicio_ms": 22225.0,
+    "duracao_ms": 112.5
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 22350.0,
     "duracao_ms": 75.0
   },
   {
-    "palavra": "centavo",
-    "inicio_ms": 2550.0,
-    "duracao_ms": 550.0
+    "palavra": "boca",
+    "inicio_ms": 22437.5,
+    "duracao_ms": 350.0
   },
   {
-    "palavra": "com",
-    "inicio_ms": 3112.5,
+    "palavra": "começou",
+    "inicio_ms": 22800.0,
+    "duracao_ms": 425.0
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 23237.5,
+    "duracao_ms": 50.0
+  },
+  {
+    "palavra": "tremer",
+    "inicio_ms": 23300.0,
+    "duracao_ms": 312.5
+  },
+  {
+    "palavra": "antes",
+    "inicio_ms": 23625.0,
+    "duracao_ms": 375.0
+  },
+  {
+    "palavra": "mesmo",
+    "inicio_ms": 24012.5,
+    "duracao_ms": 387.5
+  },
+  {
+    "palavra": "do",
+    "inicio_ms": 24412.5,
+    "duracao_ms": 100.0
+  },
+  {
+    "palavra": "ambiente",
+    "inicio_ms": 24525.0,
+    "duracao_ms": 387.5
+  },
+  {
+    "palavra": "esfriar",
+    "inicio_ms": 24925.0,
+    "duracao_ms": 412.5
+  },
+  {
+    "palavra": "você",
+    "inicio_ms": 25562.5,
+    "duracao_ms": 300.0
+  },
+  {
+    "palavra": "não",
+    "inicio_ms": 25875.0,
     "duracao_ms": 175.0
   },
   {
-    "palavra": "API",
-    "inicio_ms": 3300.0,
-    "duracao_ms": 462.5
+    "palavra": "está",
+    "inicio_ms": 26062.5,
+    "duracao_ms": 225.0
+  },
+  {
+    "palavra": "com",
+    "inicio_ms": 26300.0,
+    "duracao_ms": 175.0
+  },
+  {
+    "palavra": "frio",
+    "inicio_ms": 26487.5,
+    "duracao_ms": 350.0
+  },
+  {
+    "palavra": "Você",
+    "inicio_ms": 27700.0,
+    "duracao_ms": 350.0
+  },
+  {
+    "palavra": "acabou",
+    "inicio_ms": 28062.5,
+    "duracao_ms": 437.5
+  },
+  {
+    "palavra": "de",
+    "inicio_ms": 28512.5,
+    "duracao_ms": 75.0
+  },
+  {
+    "palavra": "ouvir",
+    "inicio_ms": 28600.0,
+    "duracao_ms": 287.5
+  },
+  {
+    "palavra": "a",
+    "inicio_ms": 28900.0,
+    "duracao_ms": 87.5
+  },
+  {
+    "palavra": "conta",
+    "inicio_ms": 29000.0,
+    "duracao_ms": 325.0
+  },
+  {
+    "palavra": "chegar",
+    "inicio_ms": 29337.5,
+    "duracao_ms": 412.5
   }
 ]
