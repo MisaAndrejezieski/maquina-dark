@@ -1,25 +1,74 @@
-import { CalculateMetadataFunction, Composition } from "remotion";
+import React from 'react';
+import {
+  AbsoluteFill,
+  Audio,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from 'remotion';
+import timestamps from '../public/audios/timestamps.json';
 
-type Props = {};
+interface PalavraTempo {
+  palavra: string;
+  inicio_ms: number;
+  duracao_ms: number;
+}
 
-const calculateMetadata: CalculateMetadataFunction<Props> = () => {
-  return {};
-};
+export const MyComposition: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const tempoAtualMs = (frame / fps) * 1000;
 
-export const MyComposition = () => {
-  return (
-    <Composition
-      id="MyComp"
-      component={MyComponent}
-      durationInFrames={60}
-      fps={30}
-      width={1280}
-      height={720}
-      calculateMetadata={calculateMetadata}
-    />
+  const listaPalavras = timestamps as PalavraTempo[];
+  const palavraAtiva = listaPalavras.find(
+    (item) =>
+      tempoAtualMs >= item.inicio_ms &&
+      tempoAtualMs <= item.inicio_ms + item.duracao_ms + 80
   );
-};
 
-export const MyComponent: React.FC<Props> = () => {
-  return null;
+  const falando = Boolean(palavraAtiva);
+
+  return (
+    <AbsoluteFill
+      style={{
+        backgroundColor: '#121212',
+        justifyContent: 'center',
+        alignItems: 'center',
+        fontFamily: 'sans-serif',
+      }}
+    >
+      <Audio src={staticFile('audios/narracao.mp3')} />
+
+      {/* Avatar animado por código (SVG simples estilo canal dark) */}
+      <svg width="320" height="320" viewBox="0 0 200 200" style={{ marginBottom: 80 }}>
+        {/* Cabeça */}
+        <circle cx="100" cy="100" r="85" fill="#F5F5F5" />
+        {/* Olhos */}
+        <circle cx="70" cy="80" r="10" fill="#121212" />
+        <circle cx="130" cy="80" r="10" fill="#121212" />
+        {/* Boca (abre quando há palavra ativa no timestamp) */}
+        {falando ? (
+          <ellipse cx="100" cy="130" rx="22" ry="18" fill="#121212" />
+        ) : (
+          <rect x="78" y="128" width="44" height="6" rx="3" fill="#121212" />
+        )}
+      </svg>
+
+      {/* Legenda palavra por palavra */}
+      <div
+        style={{
+          minHeight: 120,
+          padding: '0 60px',
+          textAlign: 'center',
+          fontSize: 76,
+          fontWeight: 900,
+          color: '#FFD700',
+          textTransform: 'uppercase',
+          textShadow: '0 6px 20px rgba(0,0,0,0.9)',
+        }}
+      >
+        {palavraAtiva ? palavraAtiva.palavra : ''}
+      </div>
+    </AbsoluteFill>
+  );
 };
