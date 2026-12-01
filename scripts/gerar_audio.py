@@ -1,13 +1,15 @@
 import asyncio
 import json
+import os
 import sys
 
 import edge_tts
 
 
 async def gerar(texto: str, voz: str = "pt-BR-AntonioNeural"):
-    output_mp3 = "public/audios/narracao.mp3"
-    output_json = "public/audios/timestamps.json"
+    os.makedirs("motor/public/audios", exist_ok=True)
+    output_mp3 = "motor/public/audios/narracao.mp3"
+    output_json = "motor/public/audios/timestamps.json"
 
     communicate = edge_tts.Communicate(texto, voz)
     palavras = []
@@ -26,8 +28,8 @@ async def gerar(texto: str, voz: str = "pt-BR-AntonioNeural"):
     with open(output_json, "w", encoding="utf-8") as f:
         json.dump(palavras, f, ensure_ascii=False, indent=2)
 
-    print(f"Sucesso! Áudio salvo em {output_mp3} com {len(palavras)} palavras sincronizadas.")
+    print(f"Sucesso! Audio salvo em {output_mp3} com {len(palavras)} palavras.")
 
 if __name__ == "__main__":
-    texto_teste = sys.argv[1] if len(sys.argv) > 1 else "E aí, bora testar a máquina sem gastar um centavo com API."
+    texto_teste = sys.argv if len(sys.argv) > 1 else "E ai, bora testar a maquina sem gastar um centavo com API."
     asyncio.run(gerar(texto_teste))
