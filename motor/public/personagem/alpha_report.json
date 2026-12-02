@@ -1,0 +1,184 @@
+{
+  "luka_sheet_sem_fundo.png": {
+    "width": 1536,
+    "height": 1024,
+    "transparent_pixels": 806109,
+    "visible_pixels": 766755,
+    "partial_alpha_pixels": 0
+  },
+  "corpo_inteiro.png": {
+    "width": 354,
+    "height": 1024,
+    "transparent_pixels": 192132,
+    "visible_pixels": 170364,
+    "partial_alpha_pixels": 0
+  },
+  "exp_01.png": {
+    "width": 245,
+    "height": 222,
+    "transparent_pixels": 23186,
+    "visible_pixels": 31204,
+    "partial_alpha_pixels": 0
+  },
+  "exp_02.png": {
+    "width": 193,
+    "height": 222,
+    "transparent_pixels": 16504,
+    "visible_pixels": 26342,
+    "partial_alpha_pixels": 0
+  },
+  "exp_03.png": {
+    "width": 204,
+    "height": 222,
+    "transparent_pixels": 16801,
+    "visible_pixels": 28487,
+    "partial_alpha_pixels": 0
+  },
+  "exp_04.png": {
+    "width": 186,
+    "height": 222,
+    "transparent_pixels": 15401,
+    "visible_pixels": 25891,
+    "partial_alpha_pixels": 0
+  },
+  "exp_05.png": {
+    "width": 188,
+    "height": 222,
+    "transparent_pixels": 15921,
+    "visible_pixels": 25815,
+    "partial_alpha_pixels": 0
+  },
+  "exp_06.png": {
+    "width": 147,
+    "height": 211,
+    "transparent_pixels": 15209,
+    "visible_pixels": 15808,
+    "partial_alpha_pixels": 0
+  },
+  "exp_07.png": {
+    "width": 231,
+    "height": 249,
+    "transparent_pixels": 27255,
+    "visible_pixels": 30264,
+    "partial_alpha_pixels": 0
+  },
+  "exp_08.png": {
+    "width": 205,
+    "height": 249,
+    "transparent_pixels": 22963,
+    "visible_pixels": 28082,
+    "partial_alpha_pixels": 0
+  },
+  "exp_09.png": {
+    "width": 195,
+    "height": 249,
+    "transparent_pixels": 21440,
+    "visible_pixels": 27115,
+    "partial_alpha_pixels": 0
+  },
+  "exp_10.png": {
+    "width": 199,
+    "height": 249,
+    "transparent_pixels": 23406,
+    "visible_pixels": 26145,
+    "partial_alpha_pixels": 0
+  },
+  "exp_11.png": {
+    "width": 184,
+    "height": 249,
+    "transparent_pixels": 21445,
+    "visible_pixels": 24371,
+    "partial_alpha_pixels": 0
+  },
+  "exp_12.png": {
+    "width": 173,
+    "height": 201,
+    "transparent_pixels": 13899,
+    "visible_pixels": 20874,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_01.png": {
+    "width": 70,
+    "height": 59,
+    "transparent_pixels": 2810,
+    "visible_pixels": 1320,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_02.png": {
+    "width": 71,
+    "height": 58,
+    "transparent_pixels": 2845,
+    "visible_pixels": 1273,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_03.png": {
+    "width": 62,
+    "height": 42,
+    "transparent_pixels": 2141,
+    "visible_pixels": 463,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_04.png": {
+    "width": 69,
+    "height": 50,
+    "transparent_pixels": 2630,
+    "visible_pixels": 820,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_05.png": {
+    "width": 74,
+    "height": 48,
+    "transparent_pixels": 2699,
+    "visible_pixels": 853,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_06.png": {
+    "width": 64,
+    "height": 53,
+    "transparent_pixels": 2575,
+    "visible_pixels": 817,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_07.png": {
+    "width": 66,
+    "height": 58,
+    "transparent_pixels": 2747,
+    "visible_pixels": 1081,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_08.png": {
+    "width": 64,
+    "height": 53,
+    "transparent_pixels": 2557,
+    "visible_pixels": 835,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_09.png": {
+    "width": 72,
+    "height": 60,
+    "transparent_pixels": 3125,
+    "visible_pixels": 1195,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_10.png": {
+    "width": 64,
+    "height": 54,
+    "transparent_pixels": 2630,
+    "visible_pixels": 826,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_11.png": {
+    "width": 74,
+    "height": 55,
+    "transparent_pixels": 2966,
+    "visible_pixels": 1104,
+    "partial_alpha_pixels": 0
+  },
+  "bocas/boca_12.png": {
+    "width": 67,
+    "height": 51,
+    "transparent_pixels": 2611,
+    "visible_pixels": 806,
+    "partial_alpha_pixels": 0
+  }
+}

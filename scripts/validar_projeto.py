@@ -1,3 +1,4 @@
+import argparse
 import json
 import shutil
 import subprocess
@@ -7,6 +8,17 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 erros: list[str] = []
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Valida os insumos e o video final.")
+    parser.add_argument(
+        "--video",
+        type=Path,
+        default=Path("output/video_final.mp4"),
+        help="MP4 a validar (padrao: output/video_final.mp4)",
+    )
+    return parser.parse_args()
 
 
 def carregar_json(caminho: Path) -> dict:
@@ -27,6 +39,7 @@ def carregar_json(caminho: Path) -> dict:
     return dados
 
 
+args = parse_args()
 estado = carregar_json(RAIZ / "ESTADO.json")
 perfil = carregar_json(RAIZ / "agentes" / "perfis" / "perfil.json")
 
@@ -90,9 +103,31 @@ mp3_path = RAIZ / "motor" / "public" / "audios" / "narracao.mp3"
 if not mp3_path.is_file() or mp3_path.stat().st_size == 0:
     erros.append("Arquivo ausente ou vazio: motor/public/audios/narracao.mp3")
 
-mp4_path = RAIZ / "output" / "video_final.mp4"
+mp4_path = args.video if args.video.is_absolute() else RAIZ / args.video
 if not mp4_path.is_file() or mp4_path.stat().st_size == 0:
-    erros.append("Arquivo ausente ou vazio: output/video_final.mp4")
+    erros.append(f"Arquivo ausente ou vazio: {mp4_path}")
+
+manifest_path = RAIZ / "motor" / "public" / "personagem" / "manifest.json"
+if manifest_path.is_file():
+    manifest = carregar_json(manifest_path)
+    if manifest.get("head_count") != 12:
+        erros.append("manifest.json nao registra exatamente 12 expressoes")
+    if manifest.get("mouth_count") != 12:
+        erros.append("manifest.json nao registra exatamente 12 bocas")
+    required_assets = [
+        RAIZ / "motor" / "public" / "personagem" / "corpo_inteiro.png",
+        *(
+            RAIZ / "motor" / "public" / "personagem" / f"exp_{index:02d}.png"
+            for index in range(1, 13)
+        ),
+        *(
+            RAIZ / "motor" / "public" / "personagem" / "bocas" / f"boca_{index:02d}.png"
+            for index in range(1, 13)
+        ),
+    ]
+    for asset in required_assets:
+        if not asset.is_file() or asset.stat().st_size == 0:
+            erros.append(f"Asset Luka ausente ou vazio: {asset.relative_to(RAIZ)}")
 
 ffprobe = shutil.which("ffprobe")
 if ffprobe:

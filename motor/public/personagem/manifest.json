@@ -1,0 +1,164 @@
+{
+  "source": "motor/public/personagem/luka_sheet.png",
+  "source_width": 1536,
+  "source_height": 1024,
+  "model": "u2net",
+  "alpha_threshold": 32,
+  "component_count": 25,
+  "piece_count": 25,
+  "head_count": 12,
+  "mouth_count": 12,
+  "crop_margin_px": 12,
+  "crops": {
+    "corpo_inteiro": {
+      "x": 1,
+      "y": 0,
+      "width": 354,
+      "height": 1024
+    },
+    "exp_01.png": {
+      "x": 323,
+      "y": 0,
+      "width": 245,
+      "height": 222
+    },
+    "exp_02.png": {
+      "x": 547,
+      "y": 0,
+      "width": 193,
+      "height": 222
+    },
+    "exp_03.png": {
+      "x": 724,
+      "y": 0,
+      "width": 204,
+      "height": 222
+    },
+    "exp_04.png": {
+      "x": 909,
+      "y": 0,
+      "width": 186,
+      "height": 222
+    },
+    "exp_05.png": {
+      "x": 1078,
+      "y": 0,
+      "width": 188,
+      "height": 222
+    },
+    "exp_06.png": {
+      "x": 1247,
+      "y": 11,
+      "width": 147,
+      "height": 211
+    },
+    "exp_07.png": {
+      "x": 323,
+      "y": 198,
+      "width": 231,
+      "height": 249
+    },
+    "exp_08.png": {
+      "x": 533,
+      "y": 198,
+      "width": 205,
+      "height": 249
+    },
+    "exp_09.png": {
+      "x": 721,
+      "y": 198,
+      "width": 195,
+      "height": 249
+    },
+    "exp_10.png": {
+      "x": 896,
+      "y": 198,
+      "width": 199,
+      "height": 249
+    },
+    "exp_11.png": {
+      "x": 1071,
+      "y": 198,
+      "width": 184,
+      "height": 249
+    },
+    "exp_12.png": {
+      "x": 1232,
+      "y": 198,
+      "width": 173,
+      "height": 201
+    },
+    "bocas/boca_01.png": {
+      "x": 1395,
+      "y": 372,
+      "width": 70,
+      "height": 59
+    },
+    "bocas/boca_02.png": {
+      "x": 1460,
+      "y": 373,
+      "width": 71,
+      "height": 58
+    },
+    "bocas/boca_03.png": {
+      "x": 1402,
+      "y": 429,
+      "width": 62,
+      "height": 42
+    },
+    "bocas/boca_04.png": {
+      "x": 1462,
+      "y": 424,
+      "width": 69,
+      "height": 50
+    },
+    "bocas/boca_05.png": {
+      "x": 1398,
+      "y": 472,
+      "width": 74,
+      "height": 48
+    },
+    "bocas/boca_06.png": {
+      "x": 1467,
+      "y": 466,
+      "width": 64,
+      "height": 53
+    },
+    "bocas/boca_07.png": {
+      "x": 1404,
+      "y": 510,
+      "width": 66,
+      "height": 58
+    },
+    "bocas/boca_08.png": {
+      "x": 1468,
+      "y": 512,
+      "width": 64,
+      "height": 53
+    },
+    "bocas/boca_09.png": {
+      "x": 1401,
+      "y": 557,
+      "width": 72,
+      "height": 60
+    },
+    "bocas/boca_10.png": {
+      "x": 1468,
+      "y": 558,
+      "width": 64,
+      "height": 54
+    },
+    "bocas/boca_11.png": {
+      "x": 1400,
+      "y": 610,
+      "width": 74,
+      "height": 55
+    },
+    "bocas/boca_12.png": {
+      "x": 1467,
+      "y": 613,
+      "width": 67,
+      "height": 51
+    }
+  }
+}
