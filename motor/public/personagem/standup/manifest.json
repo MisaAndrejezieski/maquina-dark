@@ -1,0 +1,36 @@
+{
+  "body_source": "Luka\\Selfie Estilosa com Rabo de Cavalo.png",
+  "expressions_source": "Luka\\Tabela de Expressões e Sincronia Labial.png",
+  "body": "corpo.png",
+  "body_size": {
+    "width": 637,
+    "height": 1448
+  },
+  "expression_count": 24,
+  "expressions": {
+    "Normal": "normal.png",
+    "Sorrindo": "sorrindo.png",
+    "Rindo Muito": "rindo_muito.png",
+    "Piscando": "piscando.png",
+    "Com Língua": "com_lingua.png",
+    "Beijo": "beijo.png",
+    "Surpresa": "surpresa.png",
+    "Chocada": "chocada.png",
+    "Brava": "brava.png",
+    "Muito Brava": "muito_brava.png",
+    "Triste": "triste.png",
+    "Chorando": "chorando.png",
+    "Entediada": "entediada.png",
+    "Desconfiada": "desconfiada.png",
+    "Dúvida": "duvida.png",
+    "Pensativa": "pensativa.png",
+    "Animada": "animada.png",
+    "Empolgada": "empolgada.png",
+    "Tímida": "timida.png",
+    "Envergonhada": "envergonhada.png",
+    "Assustada": "assustada.png",
+    "Preocupada": "preocupada.png",
+    "Estressada": "estressada.png",
+    "Calma": "calma.png"
+  }
+}

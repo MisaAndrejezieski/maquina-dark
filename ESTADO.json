@@ -1,8 +1,8 @@
 {
-  "etapa": "concluido",
+  "etapa": "gerando_narracao_standup",
   "perfil": "agentes/perfis/perfil.json",
   "roteiro_aprovado": true,
-  "audio_gerado": true,
-  "video_renderizado": true,
-  "arquivo_final": "output/luka_animada.mp4"
+  "audio_gerado": false,
+  "video_renderizado": false,
+  "arquivo_final": "output/standup_boteco.mp4"
 }

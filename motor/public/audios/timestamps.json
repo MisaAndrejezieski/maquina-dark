@@ -1,402 +1,262 @@
 [
   {
-    "palavra": "Seu",
-    "inicio_ms": 100.0,
-    "duracao_ms": 312.5
+    "palavra": "Gente",
+    "inicio_ms": 105.72579313503428,
+    "duracao_ms": 885.7545456127616
   },
   {
-    "palavra": "corpo",
-    "inicio_ms": 425.0,
-    "duracao_ms": 387.5
+    "palavra": "fui",
+    "inicio_ms": 991.4803387477958,
+    "duracao_ms": 314.76915455030746
   },
   {
-    "palavra": "treme",
-    "inicio_ms": 825.0,
-    "duracao_ms": 262.5
+    "palavra": "na",
+    "inicio_ms": 1306.2494932981033,
+    "duracao_ms": 192.37466781247417
   },
   {
-    "palavra": "de",
-    "inicio_ms": 1100.0,
-    "duracao_ms": 112.5
-  },
-  {
-    "palavra": "frio",
-    "inicio_ms": 1225.0,
-    "duracao_ms": 325.0
-  },
-  {
-    "palavra": "por",
-    "inicio_ms": 1562.5,
-    "duracao_ms": 125.0
-  },
-  {
-    "palavra": "uma",
-    "inicio_ms": 1700.0,
-    "duracao_ms": 137.5
-  },
-  {
-    "palavra": "razão",
-    "inicio_ms": 1850.0,
-    "duracao_ms": 325.0
-  },
-  {
-    "palavra": "meio",
-    "inicio_ms": 2187.5,
-    "duracao_ms": 237.5
-  },
-  {
-    "palavra": "dramática",
-    "inicio_ms": 2437.5,
-    "duracao_ms": 587.5
-  },
-  {
-    "palavra": "a",
-    "inicio_ms": 3337.5,
-    "duracao_ms": 112.5
-  },
-  {
-    "palavra": "vida",
-    "inicio_ms": 3462.5,
-    "duracao_ms": 237.5
-  },
-  {
-    "palavra": "decidiu",
-    "inicio_ms": 3712.5,
-    "duracao_ms": 400.0
-  },
-  {
-    "palavra": "ligar",
-    "inicio_ms": 4125.0,
-    "duracao_ms": 287.5
-  },
-  {
-    "palavra": "o",
-    "inicio_ms": 4425.0,
-    "duracao_ms": 37.5
-  },
-  {
-    "palavra": "aquecedor",
-    "inicio_ms": 4475.0,
-    "duracao_ms": 562.5
-  },
-  {
-    "palavra": "sem",
-    "inicio_ms": 5050.0,
-    "duracao_ms": 212.5
-  },
-  {
-    "palavra": "consentimento",
-    "inicio_ms": 5275.0,
-    "duracao_ms": 775.0
-  },
-  {
-    "palavra": "O",
-    "inicio_ms": 6912.5,
-    "duracao_ms": 112.5
-  },
-  {
-    "palavra": "tremor",
-    "inicio_ms": 7037.5,
-    "duracao_ms": 437.5
-  },
-  {
-    "palavra": "é",
-    "inicio_ms": 7487.5,
-    "duracao_ms": 50.0
-  },
-  {
-    "palavra": "uma",
-    "inicio_ms": 7550.0,
-    "duracao_ms": 150.0
-  },
-  {
-    "palavra": "reação",
-    "inicio_ms": 7712.5,
-    "duracao_ms": 475.0
-  },
-  {
-    "palavra": "involuntária",
-    "inicio_ms": 8200.0,
-    "duracao_ms": 662.5
-  },
-  {
-    "palavra": "dos",
-    "inicio_ms": 8875.0,
-    "duracao_ms": 187.5
-  },
-  {
-    "palavra": "músculos",
-    "inicio_ms": 9075.0,
-    "duracao_ms": 575.0
-  },
-  {
-    "palavra": "que",
-    "inicio_ms": 9900.0,
-    "duracao_ms": 137.5
-  },
-  {
-    "palavra": "se",
-    "inicio_ms": 10050.0,
-    "duracao_ms": 125.0
-  },
-  {
-    "palavra": "contraem",
-    "inicio_ms": 10187.5,
-    "duracao_ms": 462.5
-  },
-  {
-    "palavra": "rapidamente",
-    "inicio_ms": 10662.5,
-    "duracao_ms": 687.5
-  },
-  {
-    "palavra": "para",
-    "inicio_ms": 11362.5,
-    "duracao_ms": 187.5
-  },
-  {
-    "palavra": "gerar",
-    "inicio_ms": 11562.5,
-    "duracao_ms": 287.5
-  },
-  {
-    "palavra": "calor.",
-    "inicio_ms": 11862.5,
-    "duracao_ms": 412.5
-  },
-  {
-    "palavra": "Quanto",
-    "inicio_ms": 13137.5,
-    "duracao_ms": 362.5
-  },
-  {
-    "palavra": "mais",
-    "inicio_ms": 13512.5,
-    "duracao_ms": 225.0
-  },
-  {
-    "palavra": "frio",
-    "inicio_ms": 13750.0,
-    "duracao_ms": 325.0
-  },
-  {
-    "palavra": "mais",
-    "inicio_ms": 14350.0,
-    "duracao_ms": 237.5
-  },
-  {
-    "palavra": "o",
-    "inicio_ms": 14600.0,
-    "duracao_ms": 112.5
-  },
-  {
-    "palavra": "cérebro",
-    "inicio_ms": 14725.0,
-    "duracao_ms": 425.0
-  },
-  {
-    "palavra": "ordena",
-    "inicio_ms": 15162.5,
-    "duracao_ms": 400.0
-  },
-  {
-    "palavra": "essa",
-    "inicio_ms": 15575.0,
-    "duracao_ms": 225.0
-  },
-  {
-    "palavra": "tremedeira",
-    "inicio_ms": 15812.5,
-    "duracao_ms": 525.0
-  },
-  {
-    "palavra": "como",
-    "inicio_ms": 16612.5,
-    "duracao_ms": 212.5
-  },
-  {
-    "palavra": "um",
-    "inicio_ms": 16837.5,
-    "duracao_ms": 87.5
-  },
-  {
-    "palavra": "aplicativo",
-    "inicio_ms": 16937.5,
-    "duracao_ms": 612.5
-  },
-  {
-    "palavra": "rodando",
-    "inicio_ms": 17562.5,
-    "duracao_ms": 412.5
-  },
-  {
-    "palavra": "em",
-    "inicio_ms": 17987.5,
-    "duracao_ms": 62.5
-  },
-  {
-    "palavra": "segundo",
-    "inicio_ms": 18062.5,
-    "duracao_ms": 437.5
-  },
-  {
-    "palavra": "plano",
-    "inicio_ms": 18512.5,
-    "duracao_ms": 387.5
+    "palavra": "academia",
+    "inicio_ms": 1498.6241611105775,
+    "duracao_ms": 810.6273741621853
   },
   {
     "palavra": "e",
-    "inicio_ms": 18912.5,
-    "duracao_ms": 37.5
+    "inicio_ms": 2309.251535272763,
+    "duracao_ms": 105.39525246869016
   },
   {
-    "palavra": "sugando",
-    "inicio_ms": 18962.5,
-    "duracao_ms": 400.0
+    "palavra": "decidi",
+    "inicio_ms": 2414.646787741453,
+    "duracao_ms": 615.3722805429952
   },
   {
-    "palavra": "a",
-    "inicio_ms": 19375.0,
-    "duracao_ms": 25.0
+    "palavra": "que",
+    "inicio_ms": 3030.019068284448,
+    "duracao_ms": 168.85906040682585
   },
   {
-    "palavra": "bateria",
-    "inicio_ms": 19412.5,
-    "duracao_ms": 537.5
+    "palavra": "vou",
+    "inicio_ms": 3198.878128691274,
+    "duracao_ms": 287.94814048121407
   },
   {
-    "palavra": "Mas",
-    "inicio_ms": 20812.5,
-    "duracao_ms": 312.5
+    "palavra": "ter",
+    "inicio_ms": 3486.826269172488,
+    "duracao_ms": 234.3533324382206
   },
   {
-    "palavra": "tem",
-    "inicio_ms": 21137.5,
-    "duracao_ms": 150.0
-  },
-  {
-    "palavra": "um",
-    "inicio_ms": 21300.0,
-    "duracao_ms": 87.5
-  },
-  {
-    "palavra": "detalhe",
-    "inicio_ms": 21400.0,
-    "duracao_ms": 487.5
-  },
-  {
-    "palavra": "se",
-    "inicio_ms": 22225.0,
-    "duracao_ms": 112.5
-  },
-  {
-    "palavra": "a",
-    "inicio_ms": 22350.0,
-    "duracao_ms": 75.0
-  },
-  {
-    "palavra": "boca",
-    "inicio_ms": 22437.5,
-    "duracao_ms": 350.0
-  },
-  {
-    "palavra": "começou",
-    "inicio_ms": 22800.0,
-    "duracao_ms": 425.0
-  },
-  {
-    "palavra": "a",
-    "inicio_ms": 23237.5,
-    "duracao_ms": 50.0
-  },
-  {
-    "palavra": "tremer",
-    "inicio_ms": 23300.0,
-    "duracao_ms": 312.5
-  },
-  {
-    "palavra": "antes",
-    "inicio_ms": 23625.0,
-    "duracao_ms": 375.0
+    "palavra": "o",
+    "inicio_ms": 3721.1796016107087,
+    "duracao_ms": 68.89411888522318
   },
   {
     "palavra": "mesmo",
-    "inicio_ms": 24012.5,
-    "duracao_ms": 387.5
+    "inicio_ms": 3790.073720495932,
+    "duracao_ms": 522.3959131098186
   },
   {
-    "palavra": "do",
-    "inicio_ms": 24412.5,
-    "duracao_ms": 100.0
+    "palavra": "corpo",
+    "inicio_ms": 4312.4696336057505,
+    "duracao_ms": 551.8140324144761
   },
   {
-    "palavra": "ambiente",
-    "inicio_ms": 24525.0,
-    "duracao_ms": 387.5
+    "palavra": "da",
+    "inicio_ms": 4864.2836660202265,
+    "duracao_ms": 152.80422804152295
   },
   {
-    "palavra": "esfriar",
-    "inicio_ms": 24925.0,
-    "duracao_ms": 412.5
-  },
-  {
-    "palavra": "você",
-    "inicio_ms": 25562.5,
-    "duracao_ms": 300.0
-  },
-  {
-    "palavra": "não",
-    "inicio_ms": 25875.0,
-    "duracao_ms": 175.0
-  },
-  {
-    "palavra": "está",
-    "inicio_ms": 26062.5,
-    "duracao_ms": 225.0
-  },
-  {
-    "palavra": "com",
-    "inicio_ms": 26300.0,
-    "duracao_ms": 175.0
-  },
-  {
-    "palavra": "frio",
-    "inicio_ms": 26487.5,
-    "duracao_ms": 350.0
-  },
-  {
-    "palavra": "Você",
-    "inicio_ms": 27700.0,
-    "duracao_ms": 350.0
-  },
-  {
-    "palavra": "acabou",
-    "inicio_ms": 28062.5,
-    "duracao_ms": 437.5
+    "palavra": "professora",
+    "inicio_ms": 5017.0878940617495,
+    "duracao_ms": 851.7560770744749
   },
   {
     "palavra": "de",
-    "inicio_ms": 28512.5,
-    "duracao_ms": 75.0
+    "inicio_ms": 5868.843971136224,
+    "duracao_ms": 157.10125670400066
   },
   {
-    "palavra": "ouvir",
-    "inicio_ms": 28600.0,
-    "duracao_ms": 287.5
+    "palavra": "pilates",
+    "inicio_ms": 6025.945227840225,
+    "duracao_ms": 1141.2152606018353
   },
   {
-    "palavra": "a",
-    "inicio_ms": 28900.0,
-    "duracao_ms": 87.5
+    "palavra": "amanhã",
+    "inicio_ms": 7167.16048844206,
+    "duracao_ms": 498.54976503782564
   },
   {
-    "palavra": "conta",
-    "inicio_ms": 29000.0,
-    "duracao_ms": 325.0
+    "palavra": "bem",
+    "inicio_ms": 7665.710253479886,
+    "duracao_ms": 282.7067099148953
   },
   {
-    "palavra": "chegar",
-    "inicio_ms": 29337.5,
-    "duracao_ms": 412.5
+    "palavra": "cedo",
+    "inicio_ms": 7948.416963394781,
+    "duracao_ms": 459.30986593321995
+  },
+  {
+    "palavra": "vou",
+    "inicio_ms": 8407.726829328001,
+    "duracao_ms": 269.76840383226954
+  },
+  {
+    "palavra": "levar",
+    "inicio_ms": 8677.49523316027,
+    "duracao_ms": 440.9884689986975
+  },
+  {
+    "palavra": "coxinha",
+    "inicio_ms": 9118.483702158968,
+    "duracao_ms": 678.0333468628651
+  },
+  {
+    "palavra": "com",
+    "inicio_ms": 9796.517049021833,
+    "duracao_ms": 257.255078606373
+  },
+  {
+    "palavra": "Coca",
+    "inicio_ms": 10053.772127628206,
+    "duracao_ms": 465.448478308188
+  },
+  {
+    "palavra": "pra",
+    "inicio_ms": 10519.220605936394,
+    "duracao_ms": 250.36094470833086
+  },
+  {
+    "palavra": "ela",
+    "inicio_ms": 10769.581550644725,
+    "duracao_ms": 669.1559689667574
+  },
+  {
+    "palavra": "bastante",
+    "inicio_ms": 11438.737519611483,
+    "duracao_ms": 750.6578532682615
+  },
+  {
+    "palavra": "coxinha",
+    "inicio_ms": 12189.395372879744,
+    "duracao_ms": 1756.35144066887
+  },
+  {
+    "palavra": "Falando",
+    "inicio_ms": 13945.746813548614,
+    "duracao_ms": 635.0630602380879
+  },
+  {
+    "palavra": "em",
+    "inicio_ms": 14580.809873786702,
+    "duracao_ms": 166.54527574241365
+  },
+  {
+    "palavra": "emagrecer",
+    "inicio_ms": 14747.355149529116,
+    "duracao_ms": 1220.3089200485447
+  },
+  {
+    "palavra": "vi",
+    "inicio_ms": 15967.66406957766,
+    "duracao_ms": 237.0920979593593
+  },
+  {
+    "palavra": "que",
+    "inicio_ms": 16204.75616753702,
+    "duracao_ms": 156.15685480016145
+  },
+  {
+    "palavra": "agora",
+    "inicio_ms": 16360.913022337181,
+    "duracao_ms": 520.554329397326
+  },
+  {
+    "palavra": "tem",
+    "inicio_ms": 16881.467351734507,
+    "duracao_ms": 239.7836433853081
+  },
+  {
+    "palavra": "uma",
+    "inicio_ms": 17121.250995119815,
+    "duracao_ms": 205.64351456144504
+  },
+  {
+    "palavra": "caneta",
+    "inicio_ms": 17326.89450968126,
+    "duracao_ms": 654.0927586004909
+  },
+  {
+    "palavra": "que",
+    "inicio_ms": 17980.98726828175,
+    "duracao_ms": 173.15608906930356
+  },
+  {
+    "palavra": "promete",
+    "inicio_ms": 18154.143357351055,
+    "duracao_ms": 678.363887529209
+  },
+  {
+    "palavra": "ajudar",
+    "inicio_ms": 18832.507244880264,
+    "duracao_ms": 1740.8632494458725
+  },
+  {
+    "palavra": "Comprei",
+    "inicio_ms": 20573.370494326136,
+    "duracao_ms": 547.2809032760379
+  },
+  {
+    "palavra": "uma",
+    "inicio_ms": 21120.651397602174,
+    "duracao_ms": 216.220815884466
+  },
+  {
+    "palavra": "Bic",
+    "inicio_ms": 21336.87221348664,
+    "duracao_ms": 337.24591986173255
+  },
+  {
+    "palavra": "e",
+    "inicio_ms": 21674.118133348373,
+    "duracao_ms": 109.31452036962946
+  },
+  {
+    "palavra": "anotei",
+    "inicio_ms": 21783.432653718002,
+    "duracao_ms": 538.8285062366595
+  },
+  {
+    "palavra": "começar",
+    "inicio_ms": 22322.26115995466,
+    "duracao_ms": 668.6837680148346
+  },
+  {
+    "palavra": "segunda",
+    "inicio_ms": 22990.944927969496,
+    "duracao_ms": 1789.68882787447
+  },
+  {
+    "palavra": "Já",
+    "inicio_ms": 24780.633755843966,
+    "duracao_ms": 209.79888293834665
+  },
+  {
+    "palavra": "estou",
+    "inicio_ms": 24990.432638782313,
+    "duracao_ms": 422.9976127305199
+  },
+  {
+    "palavra": "na",
+    "inicio_ms": 25413.430251512833,
+    "duracao_ms": 168.7646202164433
+  },
+  {
+    "palavra": "terceira",
+    "inicio_ms": 25582.194871729276,
+    "duracao_ms": 708.5847484521328
+  },
+  {
+    "palavra": "segunda",
+    "inicio_ms": 26290.77962018141,
+    "duracao_ms": 583.6874999999964
   }
 ]
