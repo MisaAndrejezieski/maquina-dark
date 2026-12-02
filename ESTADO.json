@@ -1,8 +1,8 @@
 {
-  "etapa": "gerando_narracao_standup",
+  "etapa": "concluido",
   "perfil": "agentes/perfis/perfil.json",
   "roteiro_aprovado": true,
-  "audio_gerado": false,
-  "video_renderizado": false,
+  "audio_gerado": true,
+  "video_renderizado": true,
   "arquivo_final": "output/standup_boteco.mp4"
 }

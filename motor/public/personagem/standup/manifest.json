@@ -32,5 +32,31 @@
     "Preocupada": "preocupada.png",
     "Estressada": "estressada.png",
     "Calma": "calma.png"
+  },
+  "faces": {
+    "Normal": "faces/normal.png",
+    "Sorrindo": "faces/sorrindo.png",
+    "Rindo Muito": "faces/rindo_muito.png",
+    "Piscando": "faces/piscando.png",
+    "Com Língua": "faces/com_lingua.png",
+    "Beijo": "faces/beijo.png",
+    "Surpresa": "faces/surpresa.png",
+    "Chocada": "faces/chocada.png",
+    "Brava": "faces/brava.png",
+    "Muito Brava": "faces/muito_brava.png",
+    "Triste": "faces/triste.png",
+    "Chorando": "faces/chorando.png",
+    "Entediada": "faces/entediada.png",
+    "Desconfiada": "faces/desconfiada.png",
+    "Dúvida": "faces/duvida.png",
+    "Pensativa": "faces/pensativa.png",
+    "Animada": "faces/animada.png",
+    "Empolgada": "faces/empolgada.png",
+    "Tímida": "faces/timida.png",
+    "Envergonhada": "faces/envergonhada.png",
+    "Assustada": "faces/assustada.png",
+    "Preocupada": "faces/preocupada.png",
+    "Estressada": "faces/estressada.png",
+    "Calma": "faces/calma.png"
   }
 }

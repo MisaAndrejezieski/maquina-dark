@@ -8,7 +8,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from rembg import new_session, remove
 
 
@@ -17,6 +17,7 @@ BODY_SOURCE = ROOT / "Luka" / "Selfie Estilosa com Rabo de Cavalo.png"
 EXPRESSIONS_SOURCE = ROOT / "Luka" / "Tabela de Expressões e Sincronia Labial.png"
 OUTPUT = ROOT / "motor" / "public" / "personagem" / "standup"
 COLUMN_WIDTH = 192
+FACE_CROP = (48, 78, 152, 158)
 EXPRESSION_ROWS = (
     (0, 190),
     (230, 408),
@@ -115,10 +116,13 @@ def main() -> None:
     session = new_session("u2net", providers=["CPUExecutionProvider"])
     with tempfile.TemporaryDirectory(prefix="luka-standup-", dir=OUTPUT) as temporary:
         staging = Path(temporary)
+        faces_staging = staging / "faces"
+        faces_staging.mkdir()
         body = create_cutout(body_source, session)
         body.save(staging / "corpo.png")
 
         expression_files: dict[str, str] = {}
+        face_files: dict[str, str] = {}
         for index, name in enumerate(EXPRESSION_NAMES):
             row, column = divmod(index, 8)
             top, bottom = EXPRESSION_ROWS[row]
@@ -134,6 +138,26 @@ def main() -> None:
             filename = f"{slugify(name)}.png"
             expression.save(staging / filename)
             expression_files[name] = filename
+            face_filename = filename
+            face_crop = expression.crop(
+                (
+                    FACE_CROP[0],
+                    FACE_CROP[1],
+                    min(FACE_CROP[2], expression.width),
+                    min(FACE_CROP[3], expression.height),
+                )
+            )
+            face_mask = Image.new("L", face_crop.size, 0)
+            ImageDraw.Draw(face_mask).ellipse(
+                (1, 1, face_crop.width - 2, face_crop.height - 2),
+                fill=255,
+            )
+            face_mask = face_mask.filter(ImageFilter.GaussianBlur(radius=6))
+            face_crop.putalpha(
+                ImageChops.multiply(face_crop.getchannel("A"), face_mask)
+            )
+            face_crop.save(faces_staging / face_filename)
+            face_files[name] = f"faces/{face_filename}"
 
         manifest = {
             "body_source": str(BODY_SOURCE.relative_to(ROOT)),
@@ -142,14 +166,20 @@ def main() -> None:
             "body_size": {"width": body.width, "height": body.height},
             "expression_count": len(expression_files),
             "expressions": expression_files,
+            "faces": face_files,
         }
         (staging / "manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
 
+        face_output = OUTPUT / "faces"
+        face_output.mkdir(exist_ok=True)
         for filename in ("corpo.png", *expression_files.values(), "manifest.json"):
             os.replace(staging / filename, OUTPUT / filename)
+        for filename in face_files.values():
+            face_name = Path(filename).name
+            os.replace(faces_staging / face_name, face_output / face_name)
 
     print(
         f"Assets gerados em {OUTPUT.relative_to(ROOT)}: "

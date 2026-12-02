@@ -123,10 +123,10 @@ const esquerdaCorpo = (1080 - larguraCorpo) / 2;
 const topoCorpo = 250;
 const faceCentroX = 270 * escalaCorpo;
 const faceCentroY = 235 * escalaCorpo;
-const larguraCabeca = 350 * escalaCorpo;
-const alturaCabeca = larguraCabeca;
-const esquerdaCabeca = faceCentroX - larguraCabeca * 0.49;
-const topoCabeca = faceCentroY - alturaCabeca * 0.6;
+const larguraRosto = 140 * escalaCorpo;
+const alturaRosto = 110 * escalaCorpo;
+const esquerdaRosto = faceCentroX - larguraRosto / 2;
+const topoRosto = faceCentroY - alturaRosto / 2;
 
 export const MyComposition: React.FC = () => {
   const frame = useCurrentFrame();
@@ -141,8 +141,7 @@ export const MyComposition: React.FC = () => {
   const palavraAtiva =
     indicePalavraAtiva >= 0 ? palavras[indicePalavraAtiva] : undefined;
   const expressaoAtiva = expressaoNoIndice(indicePalavraAtiva);
-  const arquivoExpressao =
-    standupManifest.expressions[rotuloExpressao[expressaoAtiva]];
+  const arquivoRosto = standupManifest.faces[rotuloExpressao[expressaoAtiva]];
 
   const inicioPalavraFrame = palavraAtiva
     ? Math.floor((palavraAtiva.inicio_ms / 1000) * fps)
@@ -346,15 +345,14 @@ export const MyComposition: React.FC = () => {
             }}
           />
           <Img
-            src={staticFile(`personagem/standup/${arquivoExpressao}`)}
+            src={staticFile(`personagem/standup/${arquivoRosto}`)}
             style={{
               position: 'absolute',
-              left: esquerdaCabeca,
-              top: topoCabeca,
-              width: larguraCabeca,
-              height: alturaCabeca,
-              objectFit: 'contain',
-              filter: 'drop-shadow(0 5px 5px rgba(25,11,5,.18))',
+              left: esquerdaRosto,
+              top: topoRosto,
+              width: larguraRosto,
+              height: alturaRosto,
+              objectFit: 'fill',
             }}
           />
         </div>
